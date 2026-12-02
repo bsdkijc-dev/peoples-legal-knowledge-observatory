@@ -6,8 +6,10 @@ date-released: "2026-11-23"
 type: software
 abstract: "An independent, verifiable, and reproducible legal knowledge research and publication system for Indonesian society under the MA Open Justice & Public Prosperity Initiative 2027-2030."
 authors:
-  - family-names: "Mustafa"
-    given-names: "Cecep"
+  - family-names: Mustafa
+    given-names: Cecep
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 license: "MIT"
 keywords:
   - "legal-literacy"
@@ -15,3 +17,11 @@ keywords:
   - "indonesia"
   - "open-justice"
   - "plain-language-law"
+repository-code: "https://github.com/bsdkijc-dev/peoples-legal-knowledge-observatory"
+identifiers:
+  - type: doi
+    value: "10.34740/kaggle/ds/13599037"
+    description: "Kaggle dataset: People's Legal Knowledge Observatory (PLKO)"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/peoples-legal-knowledge-observatory"
+    description: "GitHub repository"
